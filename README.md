@@ -1,4 +1,4 @@
-# memo.js: Classic Board Game with jQuery
+# <img src="image/favicon.svg" alt="" width="18" height="18"> memo.js: Classic Board Game with jQuery
 
 In 2013, colleagues agreed a game was hard to build, with few specialized libraries and a lot to
 wire up by hand. I disagreed. You could build one with almost anything, even something as far from
