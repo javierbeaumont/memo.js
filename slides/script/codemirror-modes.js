@@ -1,5 +1,5 @@
-/* CodeMirror 5.65.21 language modes (MIT), vendored for the deck's HTML/CSS
-   code slides. Load order: xml -> css -> htmlmixed (htmlmixed depends on
+/* CodeMirror 5.65.21 language modes (MIT), vendored for the HTML/CSS code
+   slides. Load order: xml -> css -> htmlmixed (htmlmixed depends on
    xml, css and the javascript mode bundled in codemirror.js). */
 
 // CodeMirror, copyright (c) by Marijn Haverbeke and others
